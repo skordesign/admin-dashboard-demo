@@ -1,0 +1,10 @@
+{
+  "buildCommand": "cd src/web && npm install && npm run build -- --configuration production",
+  "outputDirectory": "src/web/dist/web/browser",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://smarthub-api.fly.dev/api/:path*"
+    }
+  ]
+}

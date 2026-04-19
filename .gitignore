@@ -1,0 +1,19 @@
+# Environment
+.env
+*.env.local
+
+# .NET
+src/api/**/bin/
+src/api/**/obj/
+src/api/**/*.user
+src/api/.vs/
+src/api/SmartHub.Api/appsettings.Development.json
+
+# Angular
+src/web/node_modules/
+src/web/dist/
+src/web/.angular/
+
+# OS
+.DS_Store
+Thumbs.db

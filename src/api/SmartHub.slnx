@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SmartHub.Api/SmartHub.Api.csproj" />
+  <Project Path="SmartHub.Application/SmartHub.Application.csproj" />
+  <Project Path="SmartHub.Domain/SmartHub.Domain.csproj" />
+  <Project Path="SmartHub.Infrastructure/SmartHub.Infrastructure.csproj" />
+</Solution>

@@ -1,0 +1,38 @@
+.page-header { margin-bottom: 1.5rem; }
+.page-title { font-size: 1.5rem; font-weight: 700; margin: 0; }
+.page-subtitle { color: var(--p-text-secondary-color); font-size: 0.9rem; }
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.kpi-card {
+  background: var(--p-surface-card);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,.06);
+  border: 1px solid var(--p-surface-border);
+}
+.kpi-icon { width: 52px; height: 52px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.kpi-icon i { font-size: 1.4rem; }
+.kpi-content { display: flex; flex-direction: column; }
+.kpi-label { font-size: 0.8rem; color: var(--p-text-secondary-color); font-weight: 500; }
+.kpi-value { font-size: 1.5rem; font-weight: 700; color: var(--p-text-color); line-height: 1.2; }
+.kpi-sub { font-size: 0.75rem; color: var(--p-text-secondary-color); margin-top: 2px; }
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+:host ::ng-deep .chart-card .p-card-body { padding: 1rem; }
+code { font-size: 0.8rem; background: var(--p-surface-hover); padding: 2px 6px; border-radius: 4px; }
+
+@media (max-width: 900px) { .charts-grid { grid-template-columns: 1fr; } }
