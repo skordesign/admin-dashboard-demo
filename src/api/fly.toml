@@ -7,6 +7,10 @@ app = 'admin-dashboard-demo'
 primary_region = 'dfw'
 
 [build]
+  dockerfile = "Dockerfile"
+
+[env]
+  ASPNETCORE_ENVIRONMENT = "Production"
 
 [http_service]
   internal_port = 8080
